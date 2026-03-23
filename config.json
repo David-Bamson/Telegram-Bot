@@ -1,0 +1,20 @@
+{
+    "business_name": "TechFix",
+    "business_description": "We repair phones, laptops, and tablets. Located in Austin, Texas. Open Monday-Saturday 9am-6pm.",
+    "services": [
+        {"name": "Phone Screen Repair", "price": "$49 - $149", "time": "1-2 hours"},
+        {"name": "Laptop Repair", "price": "$79 - $299", "time": "1-3 days"},
+        {"name": "Battery Replacement", "price": "$39 - $99", "time": "30 minutes"},
+        {"name": "Data Recovery", "price": "$59 - $199", "time": "1-5 days"},
+        {"name": "Software Installation", "price": "$29 - $79", "time": "1 hour"}
+    ],
+    "faq": [
+        {"q": "Where are you located?", "a": "We are located at 742 Congress Avenue, Austin, TX 78701."},
+        {"q": "Do you offer warranty?", "a": "Yes, all repairs come with a 30-day warranty."},
+        {"q": "Do you do home service?", "a": "Yes, home service is available within Austin for an extra $25."},
+        {"q": "What payment methods do you accept?", "a": "We accept cash, credit/debit cards, Apple Pay, and Venmo."}
+    ],
+    "tone": "friendly and professional",
+    "language": "English",
+    "human_handoff_message": "Our team is ready to help! Contact us directly:\n📱 Call/Text: +1 (512) 555-0147\n📧 Email: support@techfix.com"
+}
